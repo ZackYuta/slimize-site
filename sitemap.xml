@@ -1,11 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zackyuta.github.io/slimize-site/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/how-to/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/guide/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/faq/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/compare/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/updates/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/support/</loc></url>
-  <url><loc>https://zackyuta.github.io/slimize-site/privacy/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://slimize.yutazack.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/how-to/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/how-to/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/how-to/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/how-to/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/guide/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/faq/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/compare/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/updates/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/updates/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/updates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/updates/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/support/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/support/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/privacy/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/how-to/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/how-to/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/how-to/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/how-to/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/guide/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/faq/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/compare/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/updates/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/updates/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/updates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/updates/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/support/"/>
+  </url>
+  <url><loc>https://slimize.yutazack.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://slimize.yutazack.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slimize.yutazack.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slimize.yutazack.com/en/privacy/"/>
+  </url>
 </urlset>

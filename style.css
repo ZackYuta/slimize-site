@@ -542,3 +542,15 @@ a:hover { text-decoration-thickness: 2px; }
     85% { transform: scale(1.08); }
   }
 }
+
+/* ---------- 英語ページの App Store ボタン ----------
+   Apple 公式の英語バッジ（assets/badge-appstore-en.svg）を置けるまでの代替。置いたら
+   en/ 配下の `.badge-text` を <img> に差し替える（assets/README の手順）。 */
+.badge-store.badge-text {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 22px; border-radius: 12px;
+  background: #000; color: #fff; border: 1px solid #a6a6a6;
+  font-weight: 800; font-size: 1.05rem; text-decoration: none; letter-spacing: .01em;
+}
+.badge-store.badge-text.compact { min-height: 36px; padding: 0 12px; font-size: .85rem; }
+.badge-store.badge-text:hover { background: #222; text-decoration: none; }
